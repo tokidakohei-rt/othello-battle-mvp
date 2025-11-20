@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Othello Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Othello Battle</h1>
+        <div class="game-info">
+            <div class="score-board">
+                <div class="score-item" id="black-score-container">
+                    <span class="disc black"></span>
+                    <span id="black-score">2</span>
+                </div>
+                <div class="score-item" id="white-score-container">
+                    <span class="disc white"></span>
+                    <span id="white-score">2</span>
+                </div>
+            </div>
+            <div id="turn-indicator" class="turn-indicator">Black's Turn</div>
+        </div>
+        <div id="board" class="board"></div>
+        <div class="controls">
+            <button id="reset-btn">Reset Game</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
